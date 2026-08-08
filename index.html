@@ -1,321 +1,438 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mohammad Dahamshi — DevOps Engineer</title>
-<style>
-  :root {
-    --bg: #0b1120;
-    --bg-soft: #111a2e;
-    --card: #16213a;
-    --border: #23314f;
-    --text: #e6edf7;
-    --muted: #93a3c0;
-    --accent: #38bdf8;
-    --accent-2: #818cf8;
-    --green: #34d399;
-  }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammad Dahamshi — DevOps Engineer</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --bg-soft: #111a2e;
+      --card: #16213a;
+      --border: #23314f;
+      --text: #e6edf7;
+      --muted: #93a3c0;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --green: #34d399;
+    }
 
-  * { margin: 0; padding: 0; box-sizing: border-box; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: radial-gradient(1200px 800px at 80% -10%, #1d2a4a 0%, var(--bg) 55%);
-    color: var(--text);
-    line-height: 1.6;
-  }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(1200px 800px at 80% -10%, #1d2a4a 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
 
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
 
-  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+    a:hover {
+      text-decoration: underline;
+    }
 
-  /* ── Hero ─────────────────────────────── */
-  header { padding: 96px 0 48px; }
-  .hero h1 {
-    font-size: clamp(2.2rem, 5vw, 3.5rem);
-    letter-spacing: -0.02em;
-    background: linear-gradient(90deg, var(--accent), var(--accent-2));
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
-  .hero .role { color: var(--muted); font-size: 1.15rem; margin-top: 8px; }
-  .hero p { max-width: 640px; color: var(--muted); margin-top: 16px; }
+    .wrap {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
 
-  .badges { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px; }
-  .badge {
-    font-size: 0.8rem;
-    padding: 5px 12px;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    background: var(--card);
-    color: var(--text);
-  }
+    /* ── Hero ─────────────────────────────── */
+    header {
+      padding: 96px 0 48px;
+    }
 
-  /* ── Sections ──────────────────────────── */
-  section { padding: 48px 0; }
-  h2 {
-    font-size: 1.5rem;
-    margin-bottom: 24px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  h2::after {
-    content: "";
-    flex: 1;
-    height: 1px;
-    background: linear-gradient(90deg, var(--border), transparent);
-  }
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      letter-spacing: -0.02em;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
 
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
-  .card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 20px;
-    transition: transform 0.15s ease, border-color 0.15s ease;
-  }
-  .card:hover { transform: translateY(-3px); border-color: var(--accent); }
-  .card h3 { font-size: 1.05rem; margin-bottom: 6px; }
-  .card h3 a { color: var(--text); }
-  .card .tag {
-    display: inline-block;
-    font-size: 0.7rem;
-    text-transform: uppercase;
-    letter-spacing: 0.06em;
-    color: var(--green);
-    border: 1px solid rgba(52, 211, 153, 0.35);
-    padding: 2px 8px;
-    border-radius: 6px;
-    margin-bottom: 10px;
-  }
-  .card p { color: var(--muted); font-size: 0.92rem; }
+    .hero .role {
+      color: var(--muted);
+      font-size: 1.15rem;
+      margin-top: 8px;
+    }
 
-  /* ── Skills ────────────────────────────── */
-  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-  .skill-group { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
-  .skill-group h3 { font-size: 0.95rem; margin-bottom: 10px; color: var(--accent); }
-  .skill-group ul { list-style: none; }
-  .skill-group li { color: var(--muted); font-size: 0.9rem; padding: 3px 0; }
+    .hero p {
+      max-width: 640px;
+      color: var(--muted);
+      margin-top: 16px;
+    }
 
-  /* ── Roadmap ───────────────────────────── */
-  .phase { display: flex; gap: 16px; margin-bottom: 20px; }
-  .phase-num {
-    flex-shrink: 0;
-    width: 42px; height: 42px;
-    display: flex; align-items: center; justify-content: center;
-    border-radius: 50%;
-    background: linear-gradient(135deg, var(--accent), var(--accent-2));
-    color: #0b1120;
-    font-weight: 700;
-  }
-  .phase h3 { font-size: 1.05rem; }
-  .phase p { color: var(--muted); font-size: 0.92rem; }
+    .badges {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
 
-  footer {
-    border-top: 1px solid var(--border);
-    padding: 32px 0 64px;
-    text-align: center;
-    color: var(--muted);
-    font-size: 0.9rem;
-  }
-  footer a { margin: 0 8px; }
+    .badge {
+      font-size: 0.8rem;
+      padding: 5px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--card);
+      color: var(--text);
+    }
 
-  @media (max-width: 640px) {
-    header { padding: 64px 0 32px; }
-  }
-</style>
+    /* ── Sections ──────────────────────────── */
+    section {
+      padding: 48px 0;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h2::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, var(--border), transparent);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    .card h3 a {
+      color: var(--text);
+    }
+
+    .card .tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--green);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* ── Skills ────────────────────────────── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .skill-group {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .skill-group h3 {
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+
+    .skill-group ul {
+      list-style: none;
+    }
+
+    .skill-group li {
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 3px 0;
+    }
+
+    /* ── Roadmap ───────────────────────────── */
+    .phase {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .phase-num {
+      flex-shrink: 0;
+      width: 42px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #0b1120;
+      font-weight: 700;
+    }
+
+    .phase h3 {
+      font-size: 1.05rem;
+    }
+
+    .phase p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 64px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      margin: 0 8px;
+    }
+
+    @media (max-width: 640px) {
+      header {
+        padding: 64px 0 32px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<header>
-  <div class="wrap hero">
-    <h1>Mohammad Dahamshi</h1>
-    <div class="role">DevOps Engineer — learning in public, building on a real homelab</div>
-    <p>
-      Self-driven DevOps engineer with a strong Linux and CCNA networking foundation.
-      I turn every tool I study into a working project on my Proxmox homelab —
-      from Kubernetes and CI/CD pipelines to Infrastructure as Code and cloud.
-    </p>
-    <div class="badges">
-      <span class="badge">Kubernetes</span>
-      <span class="badge">Docker</span>
-      <span class="badge">Jenkins</span>
-      <span class="badge">Ansible</span>
-      <span class="badge">Terraform</span>
-      <span class="badge">AWS</span>
-      <span class="badge">Prometheus</span>
-      <span class="badge">Grafana</span>
-      <span class="badge">Linux</span>
-      <span class="badge">Proxmox</span>
-      <span class="badge">Python</span>
-    </div>
-  </div>
-</header>
-
-<section>
-  <div class="wrap">
-    <h2>Flagship Projects</h2>
-    <div class="grid">
-
-      <div class="card">
-        <span class="tag">CI/CD · Kubernetes</span>
-        <h3><a href="https://github.com/mdahamshi/jenkins-k3s-pipeline">jenkins-k3s-pipeline</a></h3>
-        <p>Full end-to-end pipeline: git push → Gitea webhook → Jenkins → Docker build → GHCR → deploy to k3s. Custom Jenkins image with kubectl, zero manual steps.</p>
-      </div>
-
-      <div class="card">
-        <span class="tag">CI/CD · Kustomize</span>
-        <h3><a href="https://github.com/mdahamshi/learn-jenkins-app">learn-jenkins-app</a></h3>
-        <p>Production-style React pipeline with parallel Jest + Playwright tests, staging E2E validation, and Kustomize overlays promoting staging → prod.</p>
-      </div>
-
-      <div class="card">
-        <span class="tag">Ansible</span>
-        <h3><a href="https://github.com/mdahamshi/ansible-homelab">ansible-homelab</a></h3>
-        <p>Automates Proxmox VMs: Docker install, deployer user, SSH hardening, Ansible Vault secrets, and a Jenkins-triggered app deployment playbook for k3s.</p>
-      </div>
-
-      <div class="card">
-        <span class="tag">Kubernetes · CKA</span>
-        <h3><a href="https://github.com/mdahamshi/cka-mock-exam">cka-mock-exam</a></h3>
-        <p>Self-hosted CKA simulator — three 17-question exams modeled on killer.sh, covering all five CKA domains on a Vagrant kubeadm cluster.</p>
-      </div>
-
-      <div class="card">
-        <span class="tag">Production App · Migration</span>
-        <h3><a href="https://github.com/mdahamshi/top-members">top-members</a></h3>
-        <p>Live full-stack app (React, Node, PostgreSQL) migrated from Docker Compose/Coolify to k3s with Jenkins CI/CD, Ansible deploy, and Traefik ingress.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>Terraform &amp; Infrastructure as Code</h2>
-    <div class="grid">
-      <div class="card">
-        <span class="tag">AWS · IAM</span>
-        <h3><a href="https://github.com/mdahamshi/terraform-project-1">terraform-project-1</a></h3>
-        <p>YAML-driven IAM users &amp; roles with <code>for_each</code>, <code>yamldecode()</code>, and assume-role policies.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Import · Lambda</span>
-        <h3><a href="https://github.com/mdahamshi/terraform-project-3">terraform-project-3</a></h3>
-        <p>Resource imports, state management, and a public Lambda function URL via <code>plan -generate-config-out</code>.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Modules · RDS</span>
-        <h3><a href="https://github.com/mdahamshi/terraform-project-4">terraform-project-4</a></h3>
-        <p>Reusable RDS module with input validation, postconditions, and private VPC isolation.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Security · OIDC</span>
-        <h3><a href="https://github.com/mdahamshi/terraform-project-5">terraform-project-5</a></h3>
-        <p>OIDC federation so Terraform Cloud authenticates to AWS without long-lived access keys.</p>
-      </div>
-      <div class="card">
-        <span class="tag">Terraform Cloud</span>
-        <h3><a href="https://github.com/mdahamshi/terraform-example-terraform-cloud">terraform-example-terraform-cloud</a></h3>
-        <p>VCS-driven workspace with a private module registry and <code>moved</code> blocks for state refactoring.</p>
+  <header>
+    <div class="wrap hero">
+      <h1>Mohammad Dahamshi</h1>
+      <div class="role">DevOps Engineer — learning in public, building on a real homelab</div>
+      <p>
+        Self-driven DevOps engineer with a strong Linux and CCNA networking foundation.
+        I turn every tool I study into a working project on my Proxmox homelab —
+        from Kubernetes and CI/CD pipelines to Infrastructure as Code and cloud.
+      </p>
+      <div class="badges">
+        <span class="badge">Kubernetes</span>
+        <span class="badge">Docker</span>
+        <span class="badge">Jenkins</span>
+        <span class="badge">Ansible</span>
+        <span class="badge">Terraform</span>
+        <span class="badge">AWS</span>
+        <span class="badge">Prometheus</span>
+        <span class="badge">Grafana</span>
+        <span class="badge">Linux</span>
+        <span class="badge">Proxmox</span>
+        <span class="badge">Python</span>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-<section>
-  <div class="wrap">
-    <h2>Skills</h2>
-    <div class="skills-grid">
-      <div class="skill-group">
-        <h3>Containers &amp; Orchestration</h3>
-        <ul>
-          <li>Docker, Docker Compose</li>
-          <li>Kubernetes · k3s · CKA certified</li>
-          <li>Helm, Kustomize</li>
-        </ul>
-      </div>
-      <div class="skill-group">
-        <h3>CI/CD</h3>
-        <ul>
-          <li>Jenkins Declarative Pipelines</li>
-          <li>GitHub Actions</li>
-          <li>Gitea webhooks</li>
-        </ul>
-      </div>
-      <div class="skill-group">
-        <h3>Infrastructure as Code</h3>
-        <ul>
-          <li>Terraform · modules · remote state</li>
-          <li>Ansible · roles · Vault</li>
-          <li>AWS (EC2, VPC, IAM, S3, RDS, Lambda)</li>
-        </ul>
-      </div>
-      <div class="skill-group">
-        <h3>Infrastructure &amp; Ops</h3>
-        <ul>
-          <li>Linux (deep), Bash, Python</li>
-          <li>Proxmox VE, Coolify, KVM/libvirt</li>
-          <li>Prometheus, Grafana</li>
-          <li>Networking (CCNA), Cloudflare Tunnel</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
+  <section>
+    <div class="wrap">
+      <h2>Flagship Projects</h2>
+      <div class="grid">
 
-<section>
-  <div class="wrap">
-    <h2>Roadmap</h2>
+        <div class="card">
+          <span class="tag">CI/CD · Kubernetes</span>
+          <h3><a href="https://github.com/mdahamshi/jenkins-k3s-pipeline">jenkins-k3s-pipeline</a></h3>
+          <p>Full end-to-end pipeline: git push → Gitea webhook → Jenkins → Docker build → GHCR → deploy to k3s. Custom
+            Jenkins image with kubectl, zero manual steps.</p>
+        </div>
 
-    <div class="phase">
-      <div class="phase-num">1</div>
-      <div>
-        <h3>CKA — Certified Kubernetes Administrator ✅</h3>
-        <p>Completed — certified in workloads, networking, RBAC, cluster upgrades, and troubleshooting.</p>
-      </div>
-    </div>
-    <div class="phase">
-      <div class="phase-num">2</div>
-      <div>
-        <h3>CI/CD &amp; IaC</h3>
-        <p>Jenkins pipelines, Ansible automation, and Terraform with remote state and reusable modules — shipped as portfolio projects.</p>
-      </div>
-    </div>
-    <div class="phase">
-      <div class="phase-num">3</div>
-      <div>
-        <h3>Cloud &amp; Observability</h3>
-        <p>AWS Cloud Practitioner (CLF-C02) — in progress, plus GitHub Actions and a Prometheus + Grafana + Telegram alerting stack on k3s.</p>
-      </div>
-    </div>
-    <div class="phase">
-      <div class="phase-num">4</div>
-      <div>
-        <h3>Job Push &amp; GitOps</h3>
-        <p>Python for DevOps, ArgoCD/GitOps, and a full application sprint toward DevOps, Platform, and Cloud roles.</p>
-      </div>
-    </div>
-  </div>
-</section>
+        <div class="card">
+          <span class="tag">CI/CD · Kustomize</span>
+          <h3><a href="https://github.com/mdahamshi/learn-jenkins-app">learn-jenkins-app</a></h3>
+          <p>Production-style React pipeline with parallel Jest + Playwright tests, staging E2E validation, and
+            Kustomize overlays promoting staging → prod.</p>
+        </div>
 
-<footer>
-  <div class="wrap">
-    <p>
-      <a href="https://github.com/mdahamshi">GitHub</a>
-      ·
-      <a href="./README.md">README</a>
-      ·
-      <a href="./roadmap.md">Full Roadmap</a>
-    </p>
-    <p style="margin-top: 12px;">Built one homelab project at a time — the homelab is the production experience.</p>
-  </div>
-</footer>
+        <div class="card">
+          <span class="tag">Ansible</span>
+          <h3><a href="https://github.com/mdahamshi/ansible-homelab">ansible-homelab</a></h3>
+          <p>Automates Proxmox VMs: Docker install, deployer user, SSH hardening, Ansible Vault secrets, and a
+            Jenkins-triggered app deployment playbook for k3s.</p>
+        </div>
+
+        <div class="card">
+          <span class="tag">Kubernetes · CKA</span>
+          <h3><a href="https://github.com/mdahamshi/cka-mock-exam">cka-mock-exam</a></h3>
+          <p>Self-hosted CKA simulator — three 17-question exams modeled on killer.sh, covering all five CKA domains on
+            a Vagrant kubeadm cluster.</p>
+        </div>
+
+        <div class="card">
+          <span class="tag">Production App · Migration</span>
+          <h3><a href="https://github.com/mdahamshi/top-members">top-members</a></h3>
+          <p>Live full-stack app (React, Node, PostgreSQL) migrated from Docker Compose/Coolify to k3s with Jenkins
+            CI/CD, Ansible deploy, and Traefik ingress.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Terraform &amp; Infrastructure as Code</h2>
+      <div class="grid">
+        <div class="card">
+          <span class="tag">AWS · IAM</span>
+          <h3><a href="https://github.com/mdahamshi/terraform-project-1">terraform-project-1</a></h3>
+          <p>YAML-driven IAM users &amp; roles with <code>for_each</code>, <code>yamldecode()</code>, and assume-role
+            policies.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Import · Lambda</span>
+          <h3><a href="https://github.com/mdahamshi/terraform-project-3">terraform-project-3</a></h3>
+          <p>Resource imports, state management, and a public Lambda function URL via
+            <code>plan -generate-config-out</code>.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Modules · RDS</span>
+          <h3><a href="https://github.com/mdahamshi/terraform-project-4">terraform-project-4</a></h3>
+          <p>Reusable RDS module with input validation, postconditions, and private VPC isolation.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Security · OIDC</span>
+          <h3><a href="https://github.com/mdahamshi/terraform-project-5">terraform-project-5</a></h3>
+          <p>OIDC federation so Terraform Cloud authenticates to AWS without long-lived access keys.</p>
+        </div>
+        <div class="card">
+          <span class="tag">Terraform Cloud</span>
+          <h3><a
+              href="https://github.com/mdahamshi/terraform-example-terraform-cloud">terraform-example-terraform-cloud</a>
+          </h3>
+          <p>VCS-driven workspace with a private module registry and <code>moved</code> blocks for state refactoring.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Containers &amp; Orchestration</h3>
+          <ul>
+            <li>Docker, Docker Compose</li>
+            <li>Kubernetes · k3s · CKA certified</li>
+            <li>Helm, Kustomize</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>CI/CD</h3>
+          <ul>
+            <li>Jenkins Declarative Pipelines</li>
+            <li>GitHub Actions</li>
+            <li>Gitea webhooks</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Infrastructure as Code</h3>
+          <ul>
+            <li>Terraform · modules · remote state</li>
+            <li>Ansible · roles · Vault</li>
+            <li>AWS (EC2, VPC, IAM, S3, RDS, Lambda)</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Infrastructure &amp; Ops</h3>
+          <ul>
+            <li>Linux (deep), Bash, Python</li>
+            <li>Proxmox VE, Coolify, KVM/libvirt</li>
+            <li>Prometheus, Grafana</li>
+            <li>Networking (CCNA), Cloudflare Tunnel</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Roadmap</h2>
+
+      <div class="phase">
+        <div class="phase-num">1</div>
+        <div>
+          <h3>CKA — Certified Kubernetes Administrator ✅</h3>
+          <p>Completed — certified in workloads, networking, RBAC, cluster upgrades, and troubleshooting.</p>
+        </div>
+      </div>
+      <div class="phase">
+        <div class="phase-num">2</div>
+        <div>
+          <h3>CI/CD &amp; IaC</h3>
+          <p>Jenkins pipelines, Ansible automation, and Terraform with remote state and reusable modules — shipped as
+            portfolio projects.</p>
+        </div>
+      </div>
+      <div class="phase">
+        <div class="phase-num">3</div>
+        <div>
+          <h3>Cloud &amp; Observability</h3>
+          <p>AWS Cloud Practitioner (CLF-C02) — in progress, plus GitHub Actions and a Prometheus + Grafana + Telegram
+            alerting stack on k3s.</p>
+        </div>
+      </div>
+      <div class="phase">
+        <div class="phase-num">4</div>
+        <div>
+          <h3>Job Push &amp; GitOps</h3>
+          <p>Python for DevOps, ArgoCD/GitOps, and a full application sprint toward DevOps, Platform, and Cloud roles.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <p>
+        <a href="https://github.com/mdahamshi">GitHub</a>
+        ·
+        <a href="https://github.com/mdahamshi/devops">README</a>
+        ·
+        <a href="./roadmap.md">Full Roadmap</a>
+      </p>
+      <p style="margin-top: 12px;">Built one homelab project at a time — the homelab is the production experience.</p>
+    </div>
+  </footer>
 
 </body>
+
 </html>
