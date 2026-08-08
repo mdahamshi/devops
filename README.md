@@ -8,9 +8,7 @@
 
 ## About Me
 
-I'm a DevOps engineer in the making with a strong foundation in Linux, networking (CCNA), and self-hosted infrastructure. My approach is simple: **learn by building real things on real infrastructure**. Every tool I study gets deployed, broken, debugged, and documented — usually on my own Proxmox homelab with k3s at its core.
-
-My homelab is my production experience, and this repository is the living record of that work.
+DevOps and Platform Engineer with 7+ years of experience in Linux systems, infrastructure automation, and CI/CD pipelines across embedded and cloud-native environments. CKA-certified with production experience building Kubernetes clusters, containerized workloads, and end-to-end deployment pipelines — backed by a CCNA foundation and a systems-level instinct that goes all the way down to the metal. My path into DevOps wasn't a pivot: at Plaqless I was hired as an Embedded Engineer and became the person who held the entire engineering organization together — Git infrastructure, build automation, Slack integrations, servers, backups, internal tooling, all of it. That's still how I work. Today the stack is Kubernetes, Terraform, Jenkins, and Ansible, with AI-assisted workflows (Claude, OpenCode) to move faster without cutting corners.
 
 ---
 
