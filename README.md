@@ -140,7 +140,7 @@ Each phase ships a portfolio project — proof of work, not just notes.
 ## 📬 Connect
 
 - **GitHub:** [mdahamshi](https://github.com/mdahamshi)
-- **Techlino:** [techlino.net](https://techlino.net)
+- **Techlino:** [techlino.net](https://techlino.net?utm_source=devops_github&utm_medium=github&utm_campaign=github_repo)
 
 ---
 
