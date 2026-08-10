@@ -1,26 +1,8 @@
 # Mohammad Dahamshi — DevOps Engineer Roadmap 2026
 
-## Your starting point
-- Docker for Absolute Beginners ✓ (done)
-- CKA (Mumshad / Udemy) — 50% done, needs resume
-- Linux deep knowledge ✓
-- CCNA networking ✓
-- Proxmox homelab (k3s, Coolify, Docker) ✓
-- Git basics ✓
-
-## Courses owned
-| Course | Instructor | Platform | Hours |
-|---|---|---|---|
-| CKA with Practice Tests | Mumshad Mannambeth | Udemy | ~30h remaining |
-| Jenkins: Jobs, Pipelines, CI/CD | Valentin Despa | Udemy | 11h |
-| Dive Into Ansible - Beginner to Expert | James Spurin | Udemy | 7.5h |
-| Terraform: Complete Guide Beginner to Expert | Lauro Fialho Müller | Udemy | 21h |
-| AWS Certified Cloud Practitioner 2026 CLF-C02 | Chetan Agrawal | Udemy | 22.5h |
-| AWS CCP Mock Exams CLF-C02 2026 | Jon Bonso | Udemy | practice tests |
-
 ## Target certifications
-- CKA (Certified Kubernetes Administrator) — Linux Foundation, $445
-- AWS Cloud Practitioner (CLF-C02) — Amazon, $100
+- CKA (Certified Kubernetes Administrator) — Linux Foundation
+- AWS Cloud Practitioner (CLF-C02) — Amazon
 
 ## Target roles
 - DevOps Engineer (primary — 927 open jobs in Israel)
@@ -34,7 +16,7 @@
 ### Weeks 1–2: CKA — workloads, networking, RBAC
 
 **Study:**
-- Resume Mumshad's CKA from where you stopped
+- Complete Mumshad's CKA curriculum
 - Deployments, ReplicaSets, DaemonSets, Services, Ingress
 - Network policies, CNI concepts (your CCNA makes this fast)
 - RBAC: Roles, ClusterRoles, ServiceAccounts — exam classic
@@ -58,7 +40,7 @@
 
 **Cert prep:**
 - Both KodeKloud CKA mock exams — aim 70%+ before booking
-- Killer.sh simulator — 2 full sessions (free with CKA exam purchase)
+- Killer.sh simulator — 2 full sessions
 - Practice kubectl imperative commands — speed matters in the 2hr exam
 
 ---
@@ -66,11 +48,10 @@
 ### Week 4: Book + sit CKA exam
 
 **Cert:**
-- Book at training.linuxfoundation.org — watch for 30–40% discount codes (CYBER, JANUARY etc.)
+- Book at training.linuxfoundation.org
 - Sit the exam — open book, can use k8s.io/docs — practice navigating docs fast
 - 2 hours, 15–20 tasks, need 66% to pass
-- Free retake included if needed — retake within 2 weeks
-
+- Retake available if needed — retake within 2 weeks
 ---
 
 ## PHASE 2 — Weeks 5–9: Jenkins + Ansible + Terraform + Portfolio Project 1
@@ -167,18 +148,18 @@
 **Cert prep:**
 - Complete all Jon Bonso mock exam sets — aim 80%+ consistently before booking
 - Review every wrong answer — understand the gap, don't just re-take
-- Book and sit AWS CCP — $100, online proctored, 90 minutes
+- Book and sit AWS CCP — online proctored, 90 minutes
 
 **Note:** CKA + AWS CCP on your CV puts you in the top 20% of DevOps applicants in Israel.
 
 ---
 
 ### Week 12: GitHub Actions + Prometheus/Grafana monitoring
-**Resource:** Free — TechWorld with Nana YouTube + Helm + homelab
+**Resource:** TechWorld with Nana YouTube + Helm + homelab
 
 **GitHub Actions (3 days):**
 - After Jenkins, GitHub Actions takes 2–3 days — same concepts, YAML-based
-- Use TechWorld with Nana's free YouTube series — no need to buy a course
+- Use TechWorld with Nana's YouTube series — same concepts as Jenkins, YAML-based
 - Build: push to GitHub → GH Actions → Docker image → deploy to k3s
 - Many Israeli startups use GitHub Actions over Jenkins — important to know both
 
@@ -266,32 +247,12 @@
 
 ---
 
-## Total cost summary
-| Item | Cost |
-|---|---|
-| CKA course (Mumshad) | Already owned |
-| Jenkins (Valentin Despa) | Already bought |
-| Ansible (James Spurin) | Already bought |
-| Terraform (Lauro Müller) | Already bought |
-| AWS CCP (Chetan Agrawal) | Already bought |
-| AWS Mock Exams (Jon Bonso) | Already bought |
-| GitHub Actions | Free (YouTube + docs) |
-| Prometheus/Grafana | Free (Helm + homelab) |
-| Python scripting | Free (build from homelab projects) |
-| **CKA exam** | **$445 (watch for 30–40% discount)** |
-| **AWS CCP exam** | **$100** |
-| **Total courses** | **All bought** |
-| **Total exams** | **~$545** |
-
----
-
 ## Key rules to follow
 
 1. **Order matters:** CKA → Jenkins → Ansible → Terraform → AWS CCP. Don't jump around.
 2. **Apply from week 10**, not week 16. CKA + Jenkins + Ansible is enough to get interviews.
 3. **Your homelab is your production experience.** Present it that way in every interview.
 4. **Three GitHub projects + two certs = hireable DevOps profile.**
-5. **Don't buy more courses.** Everything you need is already bought.
-6. **Publish on techlino.net as you learn** — it's your public proof of work.
-7. **SysAdmin is only a backup** if nothing lands by month 4.
-8. **SRE is a year-2 goal** — build DevOps experience first.
+5. **Publish on techlino.net as you learn** — it's your public proof of work.
+6. **SysAdmin is only a backup** if nothing lands by month 4.
+7. **SRE is a year-2 goal** — build DevOps experience first.

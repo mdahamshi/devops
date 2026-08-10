@@ -15,8 +15,8 @@ DevOps and Platform Engineer with 7+ years of experience in Linux systems, infra
 ## 🎯 Goals
 
 - **Certifications**
-  - **CKA — Certified Kubernetes Administrator** ✅ *(passed)*
-  - **AWS Cloud Practitioner (CLF-C02)** *(in progress)*
+  - **CKA — Certified Kubernetes Administrator**
+  - **AWS Cloud Practitioner (CLF-C02)**
 - **Target roles**
   - DevOps Engineer (primary)
   - Platform / Kubernetes Engineer (remote global)
@@ -115,7 +115,7 @@ A self-hosted member management platform (React, Node.js, PostgreSQL) running in
 
 My [roadmap](./roadmap.md) breaks the journey into four phases:
 
-1. **CKA — done ✅** — Certified Kubernetes Administrator achieved
+1. **CKA** — Kubernetes certification
 2. **CI/CD + IaC** — Jenkins pipelines, Ansible, Terraform (remote state, modules)
 3. **Cloud + Observability** — AWS CCP exam, GitHub Actions, Prometheus/Grafana alerts
 4. **Job push** — Python for DevOps, GitOps (ArgoCD), full application sprint
@@ -126,21 +126,21 @@ Each phase ships a portfolio project — proof of work, not just notes.
 
 ## 📚 Learning Path
 
-| Course | Focus | Status |
-|---|---|---|
-| CKA with Practice Tests (Mumshad) | Kubernetes | Completed ✓ |
-| Jenkins: Jobs, Pipelines, CI/CD (Valentin Despa) | CI/CD | Completed ✓ |
-| Dive Into Ansible (James Spurin) | Configuration Management | Completed ✓ |
-| Terraform Complete Guide (Lauro Müller) | IaC | Completed ✓ |
-| AWS CCP 2026 (Chetan Agrawal) | Cloud | Planned |
-| AWS Mock Exams (Jon Bonso) | Cloud | Planned |
+| Course | Focus |
+|---|---|
+| CKA with Practice Tests (Mumshad) | Kubernetes |
+| Jenkins: Jobs, Pipelines, CI/CD (Valentin Despa) | CI/CD |
+| Dive Into Ansible (James Spurin) | Configuration Management |
+| Terraform Complete Guide (Lauro Müller) | IaC |
+| AWS CCP 2026 (Chetan Agrawal) | Cloud |
+| AWS Mock Exams (Jon Bonso) | Cloud |
 
 ---
 
 ## 📬 Connect
 
 - **GitHub:** [mdahamshi](https://github.com/mdahamshi)
-- Blog posts on techlino.net (in progress)
+- **Techlino:** [techlino.net](https://techlino.net)
 
 ---
 
