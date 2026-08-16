@@ -115,6 +115,7 @@
     }
 
     .card {
+      display: block;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
@@ -125,14 +126,12 @@
     .card:hover {
       transform: translateY(-3px);
       border-color: var(--accent);
+      text-decoration: none;
     }
 
     .card h3 {
       font-size: 1.05rem;
       margin-bottom: 6px;
-    }
-
-    .card h3 a {
       color: var(--text);
     }
 
@@ -269,40 +268,49 @@
       <h2>Flagship Projects</h2>
       <div class="grid">
 
-        <div class="card">
+        <a class="card" href="https://homelab.dahamshi.xyz/">
+          <span class="tag">Self-Hosted · Proxmox</span>
+          <h3>homelab</h3>
+          <p>Full self-hosted infrastructure I run end-to-end: Proxmox VE virtualizing CI/CD to home automation, ZFS
+            backups replicated to a Proxmox Backup Server, Coolify-managed Docker workloads, per-host Traefik reverse
+            proxying, and Cloudflare Tunnels with zero inbound ports — plus a separate k3s cluster for Kubernetes
+            practice. Every config is sanitized and pulled straight from the running system.</p>
+        </a>
+
+        <a class="card" href="https://github.com/mdahamshi/jenkins-k3s-pipeline">
           <span class="tag">CI/CD · Kubernetes</span>
-          <h3><a href="https://github.com/mdahamshi/jenkins-k3s-pipeline">jenkins-k3s-pipeline</a></h3>
+          <h3>jenkins-k3s-pipeline</h3>
           <p>Full end-to-end pipeline: git push → Gitea webhook → Jenkins → Docker build → GHCR → deploy to k3s. Custom
             Jenkins image with kubectl, zero manual steps.</p>
-        </div>
+        </a>
 
-        <div class="card">
+        <a class="card" href="https://github.com/mdahamshi/learn-jenkins-app">
           <span class="tag">CI/CD · Kustomize</span>
-          <h3><a href="https://github.com/mdahamshi/learn-jenkins-app">learn-jenkins-app</a></h3>
+          <h3>learn-jenkins-app</h3>
           <p>Production-style React pipeline with parallel Jest + Playwright tests, staging E2E validation, and
             Kustomize overlays promoting staging → prod.</p>
-        </div>
+        </a>
 
-        <div class="card">
+        <a class="card" href="https://github.com/mdahamshi/ansible-homelab">
           <span class="tag">Ansible</span>
-          <h3><a href="https://github.com/mdahamshi/ansible-homelab">ansible-homelab</a></h3>
+          <h3>ansible-homelab</h3>
           <p>Automates Proxmox VMs: Docker install, deployer user, SSH hardening, Ansible Vault secrets, and a
             Jenkins-triggered app deployment playbook for k3s.</p>
-        </div>
+        </a>
 
-        <div class="card">
+        <a class="card" href="https://github.com/mdahamshi/cka-mock-exam">
           <span class="tag">Kubernetes · CKA</span>
-          <h3><a href="https://github.com/mdahamshi/cka-mock-exam">cka-mock-exam</a></h3>
+          <h3>cka-mock-exam</h3>
           <p>Self-hosted CKA simulator — three 17-question exams modeled on killer.sh, covering all five CKA domains on
             a Vagrant kubeadm cluster.</p>
-        </div>
+        </a>
 
-        <div class="card">
+        <a class="card" href="https://github.com/mdahamshi/top-members">
           <span class="tag">Production App · Migration</span>
-          <h3><a href="https://github.com/mdahamshi/top-members">top-members</a></h3>
+          <h3>top-members</h3>
           <p>Live full-stack app (React, Node, PostgreSQL) migrated from Docker Compose/Coolify to k3s with Jenkins
             CI/CD, Ansible deploy, and Traefik ingress.</p>
-        </div>
+        </a>
 
       </div>
     </div>
@@ -312,37 +320,35 @@
     <div class="wrap">
       <h2>Terraform &amp; Infrastructure as Code</h2>
       <div class="grid">
-        <div class="card">
+        <a class="card" href="https://github.com/mdahamshi/terraform-project-1">
           <span class="tag">AWS · IAM</span>
-          <h3><a href="https://github.com/mdahamshi/terraform-project-1">terraform-project-1</a></h3>
+          <h3>terraform-project-1</h3>
           <p>YAML-driven IAM users &amp; roles with <code>for_each</code>, <code>yamldecode()</code>, and assume-role
             policies.</p>
-        </div>
-        <div class="card">
+        </a>
+        <a class="card" href="https://github.com/mdahamshi/terraform-project-3">
           <span class="tag">Import · Lambda</span>
-          <h3><a href="https://github.com/mdahamshi/terraform-project-3">terraform-project-3</a></h3>
+          <h3>terraform-project-3</h3>
           <p>Resource imports, state management, and a public Lambda function URL via
             <code>plan -generate-config-out</code>.
           </p>
-        </div>
-        <div class="card">
+        </a>
+        <a class="card" href="https://github.com/mdahamshi/terraform-project-4">
           <span class="tag">Modules · RDS</span>
-          <h3><a href="https://github.com/mdahamshi/terraform-project-4">terraform-project-4</a></h3>
+          <h3>terraform-project-4</h3>
           <p>Reusable RDS module with input validation, postconditions, and private VPC isolation.</p>
-        </div>
-        <div class="card">
+        </a>
+        <a class="card" href="https://github.com/mdahamshi/terraform-project-5">
           <span class="tag">Security · OIDC</span>
-          <h3><a href="https://github.com/mdahamshi/terraform-project-5">terraform-project-5</a></h3>
+          <h3>terraform-project-5</h3>
           <p>OIDC federation so Terraform Cloud authenticates to AWS without long-lived access keys.</p>
-        </div>
-        <div class="card">
+        </a>
+        <a class="card" href="https://github.com/mdahamshi/terraform-example-terraform-cloud">
           <span class="tag">Terraform Cloud</span>
-          <h3><a
-              href="https://github.com/mdahamshi/terraform-example-terraform-cloud">terraform-example-terraform-cloud</a>
-          </h3>
+          <h3>terraform-example-terraform-cloud</h3>
           <p>VCS-driven workspace with a private module registry and <code>moved</code> blocks for state refactoring.
           </p>
-        </div>
+        </a>
       </div>
     </div>
   </section>

@@ -41,6 +41,16 @@ DevOps and Platform Engineer with 7+ years of experience in Linux systems, infra
 
 ## 📦 Projects
 
+### [homelab](https://homelab.dahamshi.xyz/)
+**Self-hosted infrastructure run end-to-end**
+
+A production-grade homelab: Proxmox VE virtualizing everything from CI/CD to home automation, backed by ZFS snapshots replicated to a Proxmox Backup Server, Docker workloads deployed through Coolify, Traefik reverse proxying per host, and Cloudflare Tunnels keeping zero ports open to the internet — plus a separate k3s cluster for Kubernetes practice and pipeline experiments.
+
+- Every config is sanitized and pulled straight from the running system, nothing hand-written for show
+- Per-host Traefik (v3.6) with the Docker provider; Let's Encrypt for public certs, private CA for internal hosts
+- Layered backups: sanoid snapshots + ZFS replication, plus nightly `vzdump` of every VM/CT into the PBS datastore
+- Source of truth: [README](https://github.com/mdahamshi/homelab) and [docs/architecture.md](https://github.com/mdahamshi/homelab/blob/main/docs/architecture.md)
+
 ### [jenkins-k3s-pipeline](https://github.com/mdahamshi/jenkins-k3s-pipeline)
 **End-to-end CI/CD pipeline on k3s** — Node.js app
 
